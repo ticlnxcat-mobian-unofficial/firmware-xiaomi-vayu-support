@@ -1,3 +1,9 @@
+firmware-xiaomi-vayu-support (0.2.0) unstable; urgency=medium
+
+  * Add Novatek touch firmware for Xiaomi vayu (huaxing/tianma)
+
+ -- O.P. TicLnxCat <op.coding@ticlnx.cat>  Thu, 25 Jul 2026 17:28:21 +0200
+
 firmware-xiaomi-vayu-support (0.1.0) unstable; urgency=medium
 
   * Initial release
