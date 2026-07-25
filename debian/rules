@@ -1,4 +1,14 @@
 #!/usr/bin/make -f
 
+# Novatek vayu firmware url's
+NOVATEK_VAYU_TIANMA_FW_URL = https://raw.githubusercontent.com/MiCode/Xiaomi_Kernel_OpenSource/refs/heads/vayu-r-oss/firmware/j20s_novatek_ts_fw01.bin.ihex
+NOVATEK_VAYU_HUAXING_FW_URL = https://raw.githubusercontent.com/MiCode/Xiaomi_Kernel_OpenSource/refs/heads/vayu-r-oss/firmware/j20s_novatek_ts_fw02.bin.ihex
+
+override_dh_auto_build:
+	wget -q "$(NOVATEK_VAYU_TIANMA_FW_URL)"
+	objcopy -I ihex -O binary j20s_novatek_ts_fw01.bin.ihex j20s_novatek_ts_fw01.bin
+	wget -q "$(NOVATEK_VAYU_HUAXING_FW_URL)"
+	objcopy -I ihex -O binary j20s_novatek_ts_fw02.bin.ihex j20s_novatek_ts_fw02.bin
+
 %:
 	dh $@
