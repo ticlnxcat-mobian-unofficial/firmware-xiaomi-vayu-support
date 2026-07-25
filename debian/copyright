@@ -21,3 +21,10 @@ License: GPL-3+
  .
  On Debian systems, the full text of the GNU General Public License
  version 3 can be found in the file `/usr/share/common-licenses/GPL-3'.
+
+Files: novatek/*
+Copyright: Novatek Microelectronics Corp. / Xiaomi Inc.
+License: Proprietary
+ This firmware is proprietary and redistribution is permitted solely
+ for the purpose of enabling hardware functionality on devices for
+ which it was originally provided.
