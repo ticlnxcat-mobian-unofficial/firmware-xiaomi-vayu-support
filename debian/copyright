@@ -1,7 +1,7 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: firmware-xiaomi-vayu-support
 Upstream-Contact: O.P. TicLnxCat <op.coding@ticlnx.cat>
-Source: https://github.com/ticlnxcat/firmware-xiaomi-vayu-support
+Source: https://github.com/ticlnxcat-mobian/firmware-xiaomi-vayu-support
 
 Files: debian/*
 Copyright: 2026 O.P. TicLnxCat <op.coding@ticlnx.cat>
