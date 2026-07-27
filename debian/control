@@ -1,18 +1,18 @@
-Source: firmware-xiaomi-vayu-support
+Source: firmware-sm8150
 Section: misc
 Priority: optional
 Maintainer: O.P. TicLnxCat <op.coding@ticlnx.cat>
 Standards-Version: 4.7.2
 Build-Depends: debhelper-compat (= 13),
                binutils
-Homepage: https://github.com/ticlnxcat-mobian/firmware-xiaomi-vayu-support
-Vcs-Git: https://github.com/ticlnxcat-mobian/firmware-xiaomi-vayu-support.git
-Vcs-Browser: https://github.com/ticlnxcat-mobian/firmware-xiaomi-vayu-support
+Homepage: https://github.com/ticlnxcat-mobian/firmware-sm8150
+Vcs-Git: https://github.com/ticlnxcat-mobian/firmware-sm8150.git
+Vcs-Browser: https://github.com/ticlnxcat-mobian/firmware-sm8150
 
-Package: firmware-xiaomi-vayu-support
+Package: firmware-sm8150
 Architecture: all
 Depends: ${misc:Depends},
-Description: Proprietary firmware files for Xiaomi vayu
+Description: Proprietary firmware files for SM8150 devices
  This package provides the required (proprietary) firmware files
- not available in the device partitions for the Xiaomi Poco X3 Pro device
+ not available in the device partitions for the SM8150 devices
  to work properly.
